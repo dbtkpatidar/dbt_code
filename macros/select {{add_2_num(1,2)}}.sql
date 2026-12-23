@@ -1,0 +1,1 @@
+select {{add_2_num(1,2)}}

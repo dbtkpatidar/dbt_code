@@ -41,5 +41,5 @@ models:
    example:
      +materialized: table
    staging:
-     +materialized: table
+      +materialized: table 
    
