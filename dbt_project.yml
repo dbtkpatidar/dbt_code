@@ -42,4 +42,10 @@ models:
      +materialized: table
      staging:
        +materialized: table 
+   bronze:
+     +materialized: table
+     +schema: bronze
+   silver:
+     +materialized: table
+     +schema: silver
    
