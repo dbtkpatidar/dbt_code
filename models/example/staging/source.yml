@@ -11,3 +11,6 @@ sources:
       - name: STG_SUPPLIER_DATA
       - name: CUST_INFO
       - name: EMPLOYEE_T
+      - name: LISTINGS
+      - name: HOSTS
+      - name: BOOKINGS
