@@ -1,0 +1,1 @@
+select * from {{source('datafeed_shared_schema','HOSTS')}}

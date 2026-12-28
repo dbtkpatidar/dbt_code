@@ -1,13 +1,10 @@
-{{ config(materialized='incremental',
-   key = 'booking_id',
-   incremental_strategy ='merge'
-) }}
+{{ config(materialized = 'incremental') }}
 
-SELECT 
+select 
 BOOKING_ID,
 LISTING_ID,
 BOOKING_DATE,
-{{ multiply(NIGHTS_BOOKED,BOOKING_AMOUNT,2) }}+CLEANING_FEE + SERVICE_FEE AS TOTAL_AMOUNT,
+{{ multiply(NIGHTS_BOOKED,BOOKING_AMOUNT) }}+ CLEANING_FEE + SERVICE_FEE AS TOTAL_AMOUNT,
 BOOKING_STATUS,
 CREATED_AT
 FROM {{ref('bronze_booking')}}
