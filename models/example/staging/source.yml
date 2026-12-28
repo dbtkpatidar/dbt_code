@@ -8,9 +8,15 @@ sources:
       - name: STG_CUSTOMER
       - name: STG_PAYMENTS
       - name: STG_ORDERS
+                             
       - name: STG_SUPPLIER_DATA
       - name: CUST_INFO
       - name: EMPLOYEE_T
       - name: LISTINGS
       - name: HOSTS
       - name: BOOKINGS
+      - name: EMP
+      - name: CUSTOMERS
+      - name: BKSVC_CLICKLEASE
+      - name: BKSVC_CLICKLEASE_ATLAS
+      - name: BKSVC_CLICKLEASE_TPG
