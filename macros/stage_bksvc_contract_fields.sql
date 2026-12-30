@@ -4,13 +4,11 @@
     {{ _etl_loaded_at }}  imported_at,
     max({{ as_of_date }}::date) over (order by (select 1)) latest_file_date,
     {{ contract_no }}::varchar(100) client_contract_id,
-    {% set contract_id_exp = "concat(cast(" ~ contract_no ~ " as varchar(100)), '_', " ~ investor_code ~ ")" %}
-    {{ contract_id_expr }} as contract_id,
+     concat(cast({{ contract_no }} as varchar(100)), '_', investor_code) contract_id,
     
     {{ contract_date_id(
-     contract_column = contract_id,
-     schedule_column = NULL,
-     day_column = as_of_date,
+     contract_column = 'contract_id',
+     day_column = 'as_of_date',
      add_days=0
      )}} contract_date_id,
      {{investor_code}}::varchar(10) investor_code,

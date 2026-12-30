@@ -20,3 +20,4 @@ sources:
       - name: BKSVC_CLICKLEASE
       - name: BKSVC_CLICKLEASE_ATLAS
       - name: BKSVC_CLICKLEASE_TPG
+      - name: prd_orders
