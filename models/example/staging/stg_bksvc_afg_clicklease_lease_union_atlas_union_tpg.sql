@@ -1,12 +1,12 @@
 select 
     {{ stage_bksvc_contract_fields(
-        contract_no = 'contractnum',
-        as_of_date = 'monthended',
-        investor_code = 'investor_code',
+        contract_no = 'contractnum', 
+        as_of_date = 'monthended',  
+        investor_code = 'investor_code', 
         contract_type = 'null',
         type_lease_loan = 'Lease',
-        _etl_loaded_at = '_etl_loaded_at',
-        client_id = 'orion_client_id',
+        _etl_loaded_at = '_etl_loaded_at', 
+        client_id = 'orion_client_id', 
         vendor_code = "'CLCK'")
     }}
  
