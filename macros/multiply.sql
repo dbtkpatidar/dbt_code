@@ -1,5 +1,5 @@
 {% macro multiply(x,y,precision) %}
 
-round( {{x}}+{{y}} )
+round( {{x}}*{{y}},{{precision}} )
 
 {% endmacro %}
